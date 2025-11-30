@@ -1,0 +1,153 @@
+.servicios-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.servicios-section {
+  margin-bottom: 4rem;
+}
+
+.section-title {
+  color: var(--cafe-oscuro);
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: var(--cafe-oscuro);
+  font-size: 1.1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.servicio-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.servicio-content {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.servicio-image {
+  width: 120px;
+  height: 120px;
+  background: var(--gris-claro);
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.servicio-text {
+  flex: 1;
+}
+
+.servicio-titulo {
+  color: var(--cafe-oscuro);
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.servicio-descripcion {
+  color: var(--cafe-oscuro);
+  margin: 0;
+}
+
+/* Sección de Contacto */
+.contacto-section {
+  margin-top: 4rem;
+  padding: 2rem 0;
+}
+
+.contacto-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contacto-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contacto-info {
+  padding: 2rem;
+}
+
+.contacto-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--gris-claro);
+}
+
+.contacto-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.contacto-item i {
+  font-size: 1.5rem;
+  color: var(--verde-tropical);
+  margin-top: 0.25rem;
+}
+
+.contacto-item h4 {
+  color: var(--cafe-oscuro);
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.contacto-item p {
+  color: var(--gris-oscuro);
+  margin: 0;
+  font-size: 1rem;
+}
+
+::ng-deep .view-services-button {
+  background-color: var(--cafe-oscuro) !important;
+  border-color: var(--cafe-oscuro) !important;
+  color: white !important;
+  display: block;
+  margin: 0 auto;
+}
+
+::ng-deep .p-rating .p-rating-icon {
+  color: #fbbf24 !important;
+}
+
+@media (max-width: 768px) {
+  .servicios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .servicio-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}
+
+

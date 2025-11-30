@@ -1,0 +1,19 @@
+<div class="servicios-container">
+  <!-- Sección de Servicios Adicionales -->
+  <div class="servicios-section">
+    <h1 class="section-title">Servicios Adicionales</h1>
+    <p class="section-subtitle">Aprovecha nuestros excelentes servicios durante tu estancia.</p>
+
+    <div class="servicios-grid">
+      <p-card *ngFor="let servicio of servicios" class="servicio-card">
+        <div class="servicio-content">
+          <div class="servicio-image" [style.background-image]="'url(' + servicio.imagen + ')'"></div>
+          <div class="servicio-text">
+            <h3 class="servicio-titulo">{{ servicio.titulo }}</h3>
+            <p class="servicio-descripcion">{{ servicio.descripcion }}</p>
+          </div>
+        </div>
+      </p-card>
+    </div>
+  </div>
+</div>
